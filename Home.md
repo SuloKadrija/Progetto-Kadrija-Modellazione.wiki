@@ -11,7 +11,7 @@ Il progetto è organizzato per separare il modello di gioco, la logica di combat
 - [Classi e interfacce](Classi-e-interfacce)
 - [Organizzazione dei dati e persistenza](Organizzazione-dei-dati-e-persistenza)
 - [Integrazione di nuove funzionalità](Integrazione-di-nuove-funzionalità)
-- [Dichiarazione dettagliata dell’AI](Dichiarazione dettagliata dell’AI)
+- [Dichiarazione dettagliata dell’AI](Dichiarazione-dettagliata-dell’AI)
 
 ## Panoramica del gioco
 
